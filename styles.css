@@ -1,0 +1,26 @@
+/*      ===================================
+           GLOBAL STYLES & RESET
+           Added in: Initial Commit (main)
+        =================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #0d2b64;
+            --primary-pink: #e84393;
+            --light-blue: #1a3a7a;
+            --dark-blue: #081b3d;
+            --light-pink: #f093c0;
+            --dark-pink: #c93576;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
